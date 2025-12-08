@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:hommie/controllers/loginscreen_controller.dart';
+import 'package:hommie/features/auth/controllers/loginscreen_controller.dart';
 import 'package:hommie/utils/app_colors.dart';
 
 class LoginScreen extends StatelessWidget {

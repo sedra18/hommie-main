@@ -1,12 +1,12 @@
 
 import 'package:get/get.dart';
-import 'package:hommie/controllers/apartment_details_controller.dart';
-import 'package:hommie/controllers/home_controller.dart';
-import 'package:hommie/controllers/loginscreen_controller.dart';
-import 'package:hommie/controllers/signup_step1_controller.dart';
-import 'package:hommie/controllers/signup_step2_controller.dart';
-import 'package:hommie/controllers/signup_step3_controller.dart';
-import 'package:hommie/controllers/signup_step4_controller.dart';
+import 'package:hommie/features/renter/controllers/apartment_details_controller.dart';
+import 'package:hommie/features/renter/controllers/home_controller.dart';
+import 'package:hommie/features/auth/controllers/loginscreen_controller.dart';
+import 'package:hommie/features/auth/controllers/signup_step1_controller.dart';
+import 'package:hommie/features/auth/controllers/signup_step2_controller.dart';
+import 'package:hommie/features/auth/controllers/signup_step3_controller.dart';
+import 'package:hommie/features/auth/controllers/signup_step4_controller.dart';
 
 class Binding extends Bindings {
   @override

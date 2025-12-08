@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:hommie/bindings/bindings.dart';
-import 'package:hommie/view/home.dart';
-import 'package:hommie/view/startupscreen.dart';
-import 'package:hommie/view/welcomescreen.dart';
+import 'package:hommie/features/renter/views/home.dart';
+import 'package:hommie/features/auth/views/startupscreen.dart';
+import 'package:hommie/features/auth/views/welcomescreen.dart';
 
 void main() {
   runApp(const MyApp());

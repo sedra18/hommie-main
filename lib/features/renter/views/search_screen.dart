@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:hommie/utils/app_colors.dart';
-import 'package:hommie/view/filter_screen.dart';
+import 'package:hommie/features/renter/views/filter_screen.dart';
 
 class SearchScreen extends StatelessWidget {
   const SearchScreen({super.key});

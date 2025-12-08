@@ -1,6 +1,6 @@
 import 'package:http/http.dart' as http;
 import 'dart:convert';
-import 'package:hommie/models/signup_step3_model.dart';
+import 'package:hommie/shared/models/signup_step3_model.dart';
 
 class SignupStep3Service {
   Future<Map<String, dynamic>> submitStep3(SignupStep3Model model) async {

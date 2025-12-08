@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:hommie/models/apartment_model.dart';
-import 'package:hommie/services/apartments_service.dart';
-import 'package:hommie/view/apartment_details_screen.dart';
+import 'package:hommie/shared/models/apartment_model.dart';
+import 'package:hommie/shared/services/apartments_service.dart';
+import 'package:hommie/features/renter/views/apartment_details_screen.dart';
 
 class HomeController extends GetxController {
   final TextEditingController searchController = TextEditingController();

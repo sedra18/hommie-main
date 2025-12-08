@@ -1,7 +1,7 @@
 
 import 'dart:convert';
 import 'package:http/http.dart' as http;
-import 'package:hommie/models/apartment_model.dart';
+import 'package:hommie/shared/models/apartment_model.dart';
 
 class ApartmentsService {
   static const String baseUrl = "http://10.0.2.2:8000/api";

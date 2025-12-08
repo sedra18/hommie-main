@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:hommie/helpers/loading_helper.dart';
-import 'package:hommie/models/user_login_model.dart';
-import 'package:hommie/view/home.dart';
+import 'package:hommie/shared/models/user_login_model.dart';
+import 'package:hommie/features/renter/views/home.dart';
 
 class LoginScreenController extends GetxController {
   

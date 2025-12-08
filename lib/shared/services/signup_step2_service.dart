@@ -1,7 +1,7 @@
 import 'dart:convert';
 import 'package:get/get.dart';
 import 'package:http/http.dart' as http;
-import 'package:hommie/models/signup_step2_model.dart';
+import 'package:hommie/shared/models/signup_step2_model.dart';
 
 class SignupStep2Service extends GetxService {
   final String baseUrl = 'http://10.0.2.2:8000/api';

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:hommie/controllers/filter_controller.dart';
+import 'package:hommie/features/renter/controllers/filter_controller.dart';
 import 'package:hommie/utils/app_colors.dart';
 
 class FilterScreen extends StatelessWidget {

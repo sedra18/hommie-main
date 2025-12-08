@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:hommie/models/apartment_model.dart';
+import 'package:hommie/shared/models/apartment_model.dart';
 
 class ApartmentDetailsController extends GetxController {
   late ApartmentModel apartment;

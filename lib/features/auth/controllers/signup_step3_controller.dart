@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:hommie/models/signup_step3_model.dart';
-import 'package:hommie/services/signup_step3_service.dart';
-import 'package:hommie/view/signup_step4.dart';
+import 'package:hommie/shared/models/signup_step3_model.dart';
+import 'package:hommie/shared/services/signup_step3_service.dart';
+import 'package:hommie/features/auth/views/signup_step4.dart';
 
 class SignupStep3Controller extends GetxController {
   final firstNameController = TextEditingController();

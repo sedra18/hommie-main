@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:hommie/controllers/home_controller.dart';
+import 'package:hommie/features/renter/controllers/home_controller.dart';
 import 'package:hommie/utils/app_colors.dart';
-import 'package:hommie/view/apartments_screen.dart';
-import 'package:hommie/view/chat_screen.dart';
-import 'package:hommie/view/custom_navbar.dart';
-import 'package:hommie/view/favorites_screen.dart';
-import 'package:hommie/view/filter_screen.dart';
-import 'package:hommie/view/profile_screen.dart';
-import 'package:hommie/view/search_screen.dart';
+import 'package:hommie/features/renter/views/apartments_screen.dart';
+import 'package:hommie/features/renter/views/chat_screen.dart';
+import 'package:hommie/features/renter/views/custom_navbar.dart';
+import 'package:hommie/features/renter/views/favorites_screen.dart';
+import 'package:hommie/features/renter/views/filter_screen.dart';
+import 'package:hommie/features/renter/views/profile_screen.dart';
+import 'package:hommie/features/renter/views/search_screen.dart';
 
 class Home extends StatelessWidget {
   const Home({super.key});

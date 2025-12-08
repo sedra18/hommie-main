@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:hommie/utils/app_colors.dart';
-import 'package:hommie/view/loginscreen.dart';
-import 'package:hommie/view/signup_step1.dart';
+import 'package:hommie/features/auth/views/loginscreen.dart';
+import 'package:hommie/features/auth/views/signup_step1.dart';
 
 class WelcomeScreen extends StatelessWidget {
   const WelcomeScreen({super.key});

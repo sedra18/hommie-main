@@ -1,8 +1,8 @@
 import 'package:get/get.dart';
 import 'package:image_picker/image_picker.dart';
-import '../models/signup_step4_model.dart';
-import '../services/signup_step4_service.dart';
-import 'package:hommie/view/home.dart';
+import '../../../shared/models/signup_step4_model.dart';
+import '../../../shared/services/signup_step4_service.dart';
+import 'package:hommie/features/renter/views/home.dart';
 
 class SignupStep4Controller extends GetxController {
   late final int pendingUserId;

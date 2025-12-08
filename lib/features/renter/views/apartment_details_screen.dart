@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:hommie/controllers/apartment_details_controller.dart';
+import 'package:hommie/features/renter/controllers/apartment_details_controller.dart';
 import 'package:hommie/utils/app_colors.dart';
-import 'package:hommie/widgets/rating_stars_widget.dart';
+import 'package:hommie/features/renter/widgets/rating_stars_widget.dart';
 
 class ApartmentDetailsScreen extends StatelessWidget {
   const ApartmentDetailsScreen({super.key});

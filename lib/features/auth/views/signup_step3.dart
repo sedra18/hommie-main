@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:hommie/controllers/signup_step3_controller.dart';
+import 'package:hommie/features/auth/controllers/signup_step3_controller.dart';
 import 'package:hommie/utils/app_colors.dart';
 
 class SignupStep3Screen extends StatelessWidget {

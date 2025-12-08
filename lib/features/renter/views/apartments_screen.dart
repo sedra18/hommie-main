@@ -1,9 +1,9 @@
 // apartments_screen.dart
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:hommie/controllers/home_controller.dart';
-import 'package:hommie/models/apartment_model.dart';
-import 'package:hommie/services/apartments_service.dart';
+import 'package:hommie/features/renter/controllers/home_controller.dart';
+import 'package:hommie/shared/models/apartment_model.dart';
+import 'package:hommie/shared/services/apartments_service.dart';
 import 'package:hommie/utils/app_colors.dart';
 
 class ApartmentsScreen extends StatelessWidget {
